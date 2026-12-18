@@ -1,0 +1,86 @@
+{
+  "letras": 3167,
+  "repetidas_removidas": 31,
+  "curtas_removidas": 0,
+  "escolhido": {
+    "vetorizador": "bow",
+    "ngramas": "1-2",
+    "classificador": "bernoulli",
+    "f1_validacao": 0.8667,
+    "desvio": 0.0157
+  },
+  "teste": {
+    "acuracia": 0.8538,
+    "f1_macro": 0.8549
+  },
+  "f1_base": 0.1008,
+  "bernoulli_bow_igual_tfidf": true,
+  "maiores_confusoes": [
+    [
+      "BOSSA NOVA",
+      "SERTANEJO",
+      32
+    ],
+    [
+      "FUNK",
+      "SERTANEJO",
+      27
+    ],
+    [
+      "SERTANEJO",
+      "BOSSA NOVA",
+      17
+    ]
+  ],
+  "palavras_por_genero": {
+    "BOSSA NOVA": [
+      "samba",
+      "all",
+      "on",
+      "that",
+      "just",
+      "it",
+      "of",
+      "and"
+    ],
+    "FUNK": [
+      "baile",
+      "mc",
+      "funk",
+      "bonde",
+      "mina",
+      "novinha",
+      "favela",
+      "porra"
+    ],
+    "GOSPEL": [
+      "adorar",
+      "vitória",
+      "glória",
+      "és",
+      "espírito",
+      "louvor",
+      "jesus",
+      "ti senhor"
+    ],
+    "SERTANEJO": [
+      "outra pessoa",
+      "celular",
+      "liguei",
+      "tô ligando",
+      "tava",
+      "ligar",
+      "minutos",
+      "desculpe"
+    ]
+  },
+  "ingles_por_genero": {
+    "BOSSA NOVA": 48,
+    "FUNK": 1,
+    "GOSPEL": 5,
+    "SERTANEJO": 0
+  },
+  "ingles_no_teste": 11,
+  "ingles_previsto_bossa": 1.0,
+  "ingles_acerto": 0.8181818181818182
+}

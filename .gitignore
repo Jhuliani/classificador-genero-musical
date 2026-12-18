@@ -1,0 +1,10 @@
+# Letras de músicas têm direitos autorais: o dataset não vai para o repositório
+data/
+*.xlsx
+
+# Gerados ao rodar treinar.py
+resultados/modelo.joblib
+
+__pycache__/
+.venv/
+.ipynb_checkpoints/
