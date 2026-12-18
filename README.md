@@ -62,7 +62,9 @@ pip install -r requirements.txt
 python treinar.py data/dataset_genero_musical.xlsx
 ```
 
-O dataset não está no repositório, porque as letras têm direitos autorais. O arquivo esperado é um Excel com as colunas `musica` (texto da letra) e `genero`. Os resultados vão para a pasta `resultados/`.
+Os resultados vão para a pasta `resultados/`.
+
+**Dataset:** [`data/dataset_genero_musical.xlsx`](data/dataset_genero_musical.xlsx), com 3.200 letras (800 por gênero) nas colunas `musica` e `genero`. Foi fornecido na disciplina e está aqui só para que os resultados possam ser reproduzidos. As letras pertencem aos seus autores e detentores de direitos; não use este arquivo para fins comerciais.
 
 **Usar o modelo treinado:**
 
